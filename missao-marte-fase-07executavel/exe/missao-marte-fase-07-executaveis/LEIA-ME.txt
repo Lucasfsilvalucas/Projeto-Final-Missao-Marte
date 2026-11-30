@@ -1,0 +1,52 @@
+MISSAO MARTE - FASE 07 - EXECUTAVEIS DESKTOP (WINDOWS)
+====================================================
+
+REQUISITOS
+- Java 17 instalado (JDK ou JRE compativel) e disponivel no PATH ou JAVA_HOME.
+- Windows com OpenGL compativel.
+- Nao e necessario instalar Gradle ou compilar o projeto.
+
+EXECUCAO
+1. Extraia o ZIP inteiro; nao mova arquivos JAR isoladamente.
+2. Para login, historico e ranking global: execute iniciar-servidor.bat.
+3. Execute iniciar-cliente.bat para abrir o jogo.
+4. Para testar sem servidor: entre como convidado (ranking local).
+
+ESTRUTURA
+- iniciar-servidor.bat: inicia a API REST da Fase 5 na porta 8080.
+- iniciar-cliente.bat: abre o cliente desktop da Fase 7.
+- cliente/lib: JARs do jogo e dependencias libGDX.
+- servidor/missao-marte-servidor-0.5.0.jar: servidor compativel da Fase 5.
+
+O QUE FOI ATUALIZADO
+- Embarque automatico e efeito de confete verde.
+- Colisao destroi obstaculos e explosao visual.
+- Inimigos evitam a area de pouso, com movimento em direcao oposta.
+- Tela de partida ampliada e resultado sobre mapa ao final.
+- Vitoria no Dificil permite continuar para fase evoluida.
+- Nave evoluida 3x3, 15 inimigos basicos, 3 evoluidos e zero asteroides.
+- Sprites e propulsao de 15 quadros para as duas naves.
+
+OBSERVACOES
+- Somente o cliente foi recompilado nesta entrega; o servidor e o JAR
+  funcional da Fase 5, reaproveitado por compatibilidade da API.
+- A execucao foi verificada em ambiente Linux com janela virtual,
+  sem audio; nao foi testada diretamente em um Windows real.
+- Evite adicionar o ZIP de executaveis diretamente dentro da pasta
+  do codigo-fonte; para entrega use a pasta extraida.
+
+Fase evoluida: mapa de 27 x 27 celulas, com camera seguindo a nave e
+mostrando somente 11 x 11 celulas por vez.
+
+ATUALIZACAO: A fase evoluida (somente apos Dificil) agora gera
+2 professores, 7 engenheiros e 7 astronautas (16 passageiros).
+A nave evoluida permanece com 5 vagas: volte a base para entregar
+os resgatados antes de embarcar mais. Sem asteroides na fase evoluida.
+
+ATUALIZACAO: inimigo evoluido aguarda 0,4 segundo antes de iniciar
+a perseguicao. Se o jogador sair do alcance durante a pausa, cancela.
+
+ATUALIZACAO: a vitoria no Dificil na fase inicial abre um painel
+separado com botoes SIM e NAO (mouse ou teclado). NAO encerra e
+mostra a pontuacao; SIM inicia a fase evoluida com os pontos atuais.
+A tela final aparece ao terminar a campanha.
