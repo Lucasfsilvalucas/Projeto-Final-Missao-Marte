@@ -1,0 +1,2 @@
+# Correção da versão desktop
+Mapa evoluído completo de 27 × 27, sem câmera de acompanhamento. A câmera fixa permite visualizar os 10 inimigos básicos e os 3 evoluídos desde o início; o renderizador seleciona explicitamente o sprite evoluído. A geração e a lógica de perseguição permanecem inalteradas. Verificação: compilação --release 17, câmera fixa em 27 posições e 200 mapas gerados com contagem e coordenadas verificadas, além da simulação de regressão de 60.000 passos. Não houve validação gráfica no Windows.

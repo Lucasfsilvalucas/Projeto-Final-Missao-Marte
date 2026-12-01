@@ -1,0 +1,2 @@
+rootProject.name = 'missao-marte-fase-07-evolucao-livre'
+include 'core', 'lwjgl3'
