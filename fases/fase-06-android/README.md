@@ -1,6 +1,6 @@
 # Missão Marte — Fase 06 (Android e servidor)
 
-Consolidação do código-fonte e das correções de 01/12/2026. A pasta `cliente` contém o jogo desktop/Android compartilhado; `servidor` contém o backend Spring Boot. Envie a pasta `fase-06-android` ao repositório único do projeto, preservando as outras fases.
+Consolidação do código-fonte e das correções de 01/12/2026. A pasta `cliente` contém o jogo desktop/Android compartilhado; `servidor` contém o backend Spring Boot.
 
 ## Correções consolidadas
 

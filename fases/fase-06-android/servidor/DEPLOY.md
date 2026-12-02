@@ -4,7 +4,7 @@ O código fica no mesmo repositório GitHub das outras fases. Antes de publicar,
 
 1. Crie uma instância PostgreSQL no Render. Guarde as credenciais apenas no painel, nunca no Git.
 2. Crie um Web Service vinculado ao repositório principal, na branch que contém a Fase 06. Se o caminho real for diferente, ajuste Root Directory.
-3. Configure Root Directory: `fase-06-android/servidor`; Runtime: Docker; Dockerfile Path: `./Dockerfile`.
+3. Configure Root Directory: `fases/fase-06-android/servidor`; Runtime: Docker; Dockerfile Path: `./Dockerfile`.
 4. Configure as variáveis de ambiente:
    - `DB_URL`: `jdbc:postgresql://HOST:5432/BANCO` (use o host e nome do banco do Render, e os requisitos de TLS da conexão; não use diretamente a URL `postgresql://`).
    - `DB_USER`: usuário do PostgreSQL.

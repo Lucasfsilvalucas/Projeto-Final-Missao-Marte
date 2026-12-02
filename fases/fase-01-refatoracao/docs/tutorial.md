@@ -2,7 +2,7 @@
 
 ## 1. Migração e problemas do original
 
-**Entrada:** dez arquivos Java da versão POO, preservados em `../fase-00-oopuro/src`. A refatoração foi produzida separadamente.
+**Entrada:** dez arquivos Java da versão POO, preservados em `../fase-00-console-original/src`. A refatoração foi produzida separadamente.
 
 O `Main.java` original tinha cerca de 570 linhas, acumulando menu e entrada (`main`, `lerLinha`, `lerDificuldade`, `lerTamanhoMapa`), turno e pontuação (`jogarPartida`), construção da missão (`criarNovaMissao`, `criarPassageiroPolimorfico`, `posicaoOcupada`), desenho (`desenharMapa`) e persistência (`loadRanking`, `saveRanking`, `parseRankingJson`). Essas responsabilidades acoplavam regras a `Scanner`, `System.out` e `Files` e impediam testar turnos sem executar o terminal.
 
