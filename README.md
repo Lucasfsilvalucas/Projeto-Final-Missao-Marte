@@ -342,9 +342,9 @@ O projeto foi organizado com Scrum, em cinco sprints:
  
 ## 👥 Integrantes
  
-| Nome | GitHub |
-| --- | --- |
-| Lucas | [Lucasfsilvalucas](https://github.com/Lucasfsilvalucas) |
-| João Pedro Palhano Militão | [yyRed-dev](https://github.com/yyRed-dev) |
+| Nome | Matricula | GitHub |
+| --- | --- | --- |
+| Lucas | 2422728 | [Lucasfsilvalucas](https://github.com/Lucasfsilvalucas) |
+| João Pedro Palhano Militão | 2522705 | [yyRed-dev](https://github.com/yyRed-dev) |
  
 Projeto Integrador desenvolvido na Unifor — 2026.
