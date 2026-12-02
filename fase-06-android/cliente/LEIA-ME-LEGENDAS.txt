@@ -1,1 +1,0 @@
-Aplicar após fase-6-atualizacao-controles.zip. Extrair na pasta cliente, substituindo os quatro arquivos Java. As legendas do teclado são ocultadas somente no modo toque (Android ou simulação desktop explicitamente ativada). Desktop normal inalterado.

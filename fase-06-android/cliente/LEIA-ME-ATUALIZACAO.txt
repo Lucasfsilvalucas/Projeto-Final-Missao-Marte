@@ -1,1 +1,0 @@
-Extraia este ZIP DENTRO da pasta cliente existente, aceitando substituir arquivos. Nao remova local.properties nem os arquivos gradlew e gradle/wrapper. Depois execute .\gradlew.bat :android:assembleDebug no mesmo terminal Java 17. Modo toque desktop: .\gradlew.bat :lwjgl3:run -Dmissaomarte.toque=true. Servidor configuravel ainda pendente. Testes em aparelho ainda pendentes.
