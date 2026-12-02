@@ -1,2 +1,0 @@
-rootProject.name = 'missao-marte-fase-03-libgdx'
-include 'core', 'lwjgl3'
