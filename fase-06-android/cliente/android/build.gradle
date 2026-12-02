@@ -10,7 +10,7 @@ android {
         targetSdk 35
         versionCode 1
         versionName '0.6.0'
-        def url = providers.gradleProperty('servidorPadrao').getOrElse('http://localhost:8080')
+        def url = providers.gradleProperty('servidorPadrao').getOrElse('https://projeto-final-missao-marte.onrender.com')
         if (!(url ==~ /https?:\/\/[A-Za-z0-9.-]+(:[0-9]{1,5})?/)) throw new GradleException('servidorPadrao inválido')
         buildConfigField 'String', 'SERVIDOR_PADRAO', '"' + url + '"'
     }

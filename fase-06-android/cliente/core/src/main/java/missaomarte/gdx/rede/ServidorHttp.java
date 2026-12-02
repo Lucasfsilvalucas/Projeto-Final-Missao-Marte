@@ -44,7 +44,7 @@ public final class ServidorHttp implements ServidorDoJogo {
                                 Consumer<Resposta<T>> retorno) {
         var pedido = new Net.HttpRequest(json == null ? Net.HttpMethods.GET : Net.HttpMethods.POST);
         pedido.setUrl(endereco + rota);
-        pedido.setTimeOut(5000);
+        pedido.setTimeOut(180000);
         pedido.setFollowRedirects(false);
         pedido.setHeader("Accept", "application/json, application/problem+json");
         if (json != null) {

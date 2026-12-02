@@ -9,7 +9,7 @@ tasks.named('run', JavaExec) {
     workingDir = rootProject.projectDir
     if (System.getProperty('os.name').toLowerCase().contains('mac')) jvmArgs '-XstartOnFirstThread'
     systemProperty 'file.encoding', 'UTF-8'
-    ['missaomarte.semente', 'missaomarte.semaudio', 'missaomarte.servidor', 'missaomarte.nave', 'missaomarte.toque'].each { chave ->
+    ['missaomarte.semente', 'missaomarte.semaudio', 'missaomarte.servidor', 'missaomarte.nave'].each { chave ->
         if (System.getProperty(chave) != null) systemProperty chave, System.getProperty(chave)
     }
 }

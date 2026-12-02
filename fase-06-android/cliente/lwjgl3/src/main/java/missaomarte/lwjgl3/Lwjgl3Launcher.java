@@ -14,13 +14,13 @@ public final class Lwjgl3Launcher {
     public static void main(String[] args) {
         Lwjgl3ApplicationConfiguration cfg = new Lwjgl3ApplicationConfiguration();
         cfg.setTitle("Missao Marte Unifor - libGDX");
-        cfg.setWindowedMode(Boolean.getBoolean("missaomarte.toque") ? 1200 : 800, 600);
+        cfg.setWindowedMode(800, 600);
         cfg.useVsync(true);
         cfg.setForegroundFPS(60);
         String seed = System.getProperty("missaomarte.semente");
         Random random = seed==null ? new Random() : new Random(Long.parseLong(seed));
         boolean semAudio = Boolean.getBoolean("missaomarte.semaudio");
-        var servidor = new ServidorHttp(System.getProperty("missaomarte.servidor", "http://localhost:8080"));
+        var servidor = new ServidorHttp(System.getProperty("missaomarte.servidor", "https://projeto-final-missao-marte.onrender.com"));
         new Lwjgl3Application(new MissaoMarteGame(new CriadorMissao(random),
             new RankingService(new ArquivoRankingRepository(Paths.get("ranking.json"))), random, semAudio, servidor), cfg);
     }
