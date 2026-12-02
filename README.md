@@ -21,6 +21,7 @@ O trabalho foi feito em etapas. Em cada fase, a equipe estudou o código existen
 - [Organização do trabalho](#-organização-do-trabalho)
 - [Limitações conhecidas](#️-limitações-conhecidas)
 - [Integrantes](#-integrantes)
+- [Download da versão final](#-download-da-versão-final)
 ---
  
 ## 🎮 O jogo
@@ -123,6 +124,8 @@ cd fase-03-libgdx-com-evidencias-github\fase-03-libgdx   # ou a pasta da Fase 4
 ```
  
 ### Fases 5 a 7 — servidor e cliente
+
+**Na versão final da Fase 6, o cliente desktop e o APK já utilizam o servidor online.** Os passos abaixo são para execução local; nesse caso, configure o cliente desktop com `-Dmissaomarte.servidor=http://localhost:8080`.
  
 Abra **dois terminais** na pasta da fase desejada.
  
@@ -146,7 +149,7 @@ A Fase 5 também tem uma versão pronta para Windows: na pasta `missao-marte-fas
  
 ### Fase 6 — Android
  
-Na Fase 6, rode antes o script que prepara o Gradle Wrapper, uma vez em cada pasta:
+Na Fase 6, caso o Gradle Wrapper ainda não esteja disponível, rode o script de preparação na pasta correspondente:
  
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\preparar-wrapper.ps1
@@ -155,10 +158,10 @@ powershell -ExecutionPolicy Bypass -File .\preparar-wrapper.ps1
 Depois, gere o APK de debug na pasta `fase-06-android\cliente`:
  
 ```powershell
-.\gradlew.bat :android:assembleDebug -PservidorPadrao=http://IP-DO-SERVIDOR:8080
+.\gradlew.bat :android:assembleDebug
 ```
  
-O APK fica em `cliente/android/build/outputs/apk/debug/`. Use `-PservidorPadrao` para apontar o aplicativo para o computador que roda o servidor (o IP dele na rede local) ou para o endereço publicado.
+O APK fica em `cliente/android/build/outputs/apk/debug/`. O endereço do Render já está configurado por padrão. Use `-PservidorPadrao` apenas se desejar substituir esse endereço, por exemplo para testar um servidor local.
  
 Para testar os controles por toque no desktop:
  
@@ -335,8 +338,8 @@ O projeto foi organizado com Scrum, em cinco sprints:
 ## ⚠️ Limitações conhecidas
  
 - **O servidor não verifica se a pontuação é legítima.** A partida é simulada no cliente, e o servidor só valida o formato e os limites dos dados recebidos. Ele não executa a lógica do jogo para conferir a pontuação enviada.
-- **A publicação em nuvem não foi feita.** O servidor está preparado para isso (Dockerfile, PostgreSQL e variáveis de ambiente, ver `DEPLOY.md`), mas a demonstração usa o servidor local.
-- **No Android, o endereço do servidor é definido ao gerar o APK** (`-PservidorPadrao`). Ainda não há uma tela para alterá-lo com o aplicativo aberto.
+- **Hospedagem gratuita no Render.** O servidor está publicado com PostgreSQL. A primeira conexão após inatividade pode demorar, e o banco gratuito está previsto para expirar em 31/12/2026.
+- **No Android, o endereço do servidor é definido ao gerar o APK** (`-PservidorPadrao`). A versão final utiliza o Render por padrão. Ainda não há uma tela para alterá-lo com o aplicativo aberto.
 - **O ranking global junta todas as dificuldades** numa lista só.
 ---
  
@@ -348,3 +351,28 @@ O projeto foi organizado com Scrum, em cinco sprints:
 | João Pedro Palhano Militão | [yyRed-dev](https://github.com/yyRed-dev) |
  
 Projeto Integrador desenvolvido na Unifor — 2026.
+
+---
+
+## 📥 Download da versão final
+
+As duas versões estão integradas ao mesmo servidor Spring Boot hospedado no Render, com autenticação, histórico de partidas e ranking global compartilhado via HTTPS. Não é necessário iniciar o servidor localmente para jogar online.
+
+| 📱 Android | 💻 Desktop — Windows |
+| :---: | :---: |
+| **[⬇ Baixar APK Android](downloads/Missao-Marte-Android.apk)** | **[⬇ Baixar versão desktop (ZIP)](downloads/Missao-Marte-Desktop.zip)** |
+| 2,40 MB · Android 8.0 ou superior | 13,4 MB · Java 17 |
+
+### Como instalar e executar
+
+| 📱 Android | 💻 Desktop — Windows |
+| --- | --- |
+| **1.** Baixe o arquivo `Missao-Marte-Android.apk` no celular. | **1.** Baixe `Missao-Marte-Desktop.zip`. |
+| **2.** Abra o APK e, se solicitado, autorize a instalação de aplicativos dessa fonte. | **2.** Clique com o botão direito no ZIP e selecione **Extrair Tudo**. |
+| **3.** Instale e abra o Missão Marte. | **3.** Abra a pasta extraída `lwjgl3` e entre em `bin`. |
+| **4.** Entre ou crie uma conta para usar o ranking online. | **4.** Execute `lwjgl3.bat` com o Java 17 instalado. Entre ou crie uma conta. |
+
+**Importante:** mantenha as pastas `bin` e `lib` juntas na versão desktop. A conexão com a internet é necessária para login, histórico e ranking global. A primeira conexão pode demorar devido à suspensão por inatividade do plano gratuito do Render.
+
+- [Servidor online](https://projeto-final-missao-marte.onrender.com)
+- [Documentação da API (Swagger)](https://projeto-final-missao-marte.onrender.com/swagger-ui/index.html)
